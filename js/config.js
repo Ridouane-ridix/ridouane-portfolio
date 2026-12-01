@@ -1,15 +1,4 @@
-/**
- * ============================================================
- * RIDOUANE — CONFIGURATION CENTRALE DU SITE
- * ============================================================
- * ⚠️ TOUS les contenus "réels" se modifient ICI.
- * Les valeurs entre [CROCHETS] sont des placeholders à remplacer.
- * Ne jamais inventer de fausses infos sans le marquer [PLACEHOLDER].
- * ============================================================
- */
-
 export const CONFIG = {
-    /* ---------- IDENTITÉ ---------- */
   identity: {
     firstName: "Ridouane",
     lastName: "Salifou",
@@ -27,7 +16,11 @@ export const CONFIG = {
     portrait: "/assets/images/portrait.jpg"
   },
 
-  /* ---------- CONTACT & RÉSEAUX ---------- */
+  availability: {
+    enabled: true,
+    type: "opportunities"
+  },
+
   contact: {
     email: "ridouanesalifou106@gmail.com",
     cv: "/assets/cv/RIDOUANE-CV.pdf",
@@ -36,28 +29,13 @@ export const CONFIG = {
       linkedin: "https://www.linkedin.com/in/ridouane-salifou/"
     }
   },
-  /* ---------- SEO ---------- */
-  seo: {
-    siteUrl: "https://ridouane-portfolio.vercel.app",
-    defaultTitle: {
-      fr: "RIDOUANE — Software Engineering · Technology · Entrepreneurship",
-      en: "RIDOUANE — Software Engineering · Technology · Entrepreneurship"
-    },
-    defaultDescription: {
-      fr: "Portfolio personnel de RIDOUANE, étudiant en génie logiciel, développeur et entrepreneur technologique.",
-      en: "Personal portfolio of RIDOUANE, software engineering student, developer and technology entrepreneur."
-    },
-    ogImage: "/assets/images/og-image.jpg"
-  },
 
-  /* ---------- LANGUE ---------- */
   i18n: {
     defaultLocale: "fr",
     supportedLocales: ["fr", "en"],
     storageKey: "ridouane-locale"
   },
 
-  /* ---------- EXPERTISE ---------- */
   skills: {
     frontend: [
       { name: "HTML5", level: "advanced" },
@@ -85,53 +63,45 @@ export const CONFIG = {
   },
 
   currentlyLearning: [
-    "React",
-    "Node.js",
-    "Python",
-    "Next.js",
-    "TypeScript"
+    "React", "Node.js", "Python", "Next.js", "TypeScript"
   ],
 
-  /* ---------- PROJETS ---------- */
   projects: [
     {
       id: "ridix-marketplace",
       title: "RIDIX Marketplace",
       category: "E-commerce / Entrepreneurship",
       description: {
-        fr: "[Description du projet — à compléter]",
-        en: "[Project description — to complete]"
+        fr: "Plateforme e-commerce conçue pour rapprocher vendeurs et acheteurs au sein d'un écosystème numérique unifié.",
+        en: "E-commerce platform designed to bring sellers and buyers together within a unified digital ecosystem."
       },
       status: "in-progress",
-      tech: ["[Tech 1]", "[Tech 2]"],
-      links: { github: null, demo: null },
-      image: "/assets/images/projects/ridix-marketplace.jpg"
+      tech: ["HTML", "CSS", "JavaScript"],
+      links: { github: null, demo: null }
     },
     {
       id: "ridix-elixir",
       title: "RIDIX Élixir",
       category: "Business / Digital Management",
       description: {
-        fr: "[Description du projet — à compléter]",
-        en: "[Project description — to complete]"
+        fr: "Marque de parfumerie artisanale alliant savoir-faire traditionnel et outils numériques modernes.",
+        en: "Artisanal perfumery brand blending traditional craftsmanship with modern digital tools."
       },
       status: "in-progress",
-      tech: ["[Tech 1]"],
-      links: { github: null, demo: null },
-      image: "/assets/images/projects/ridix-elixir.jpg"
+      tech: ["HTML", "CSS", "JavaScript"],
+      links: { github: null, demo: null }
     },
     {
       id: "roubina-ai",
       title: "ROUBINA AI",
       category: "Artificial Intelligence / Software",
       description: {
-        fr: "[Description du projet — à compléter]",
-        en: "[Project description — to complete]"
+        fr: "Projet personnel d'intelligence artificielle locale et hybride.",
+        en: "Personal project for local and hybrid artificial intelligence."
       },
       status: "idea",
-      tech: ["[Tech 1]"],
-      links: { github: null, demo: null },
-      image: "/assets/images/projects/roubina-ai.jpg"
+      tech: ["Python", "AI"],
+      links: { github: null, demo: null }
     },
     {
       id: "portfolio",
@@ -143,12 +113,10 @@ export const CONFIG = {
       },
       status: "in-progress",
       tech: ["HTML", "CSS", "JavaScript"],
-      links: { github: null, demo: null },
-      image: "/assets/images/projects/portfolio.jpg"
+      links: { github: null, demo: null }
     }
   ],
 
-  /* ---------- JOURNEY ---------- */
   journey: [
     {
       year: "2022",
@@ -159,24 +127,23 @@ export const CONFIG = {
       }
     },
     {
-      year: "2024-2025",
-      title: "Bac Professionnel Informatique & Gestion — CET Asni",
+      year: "2025",
+      title: "Bac Professionnel Informatique & Gestion — CET Assni",
       description: {
-        fr: "Obtention du Baccalauréat Professionnel en Informatique et Gestion au Centre d'Enseignement Technique Asni.",
-        en: "Obtained the Professional Baccalaureate in Computer Science and Management at CET Asni."
+        fr: "Obtention du Baccalauréat Professionnel en Informatique et Gestion au Centre d'Enseignement Technique Assni.",
+        en: "Obtained the Professional Baccalaureate in Computer Science and Management at CET Assni."
       }
     },
     {
-      year: "2025-2026",
+      year: "2026",
       title: "Licence en Génie Logiciel",
       description: {
-        fr: "Début de la formation universitaire en génie logiciel, avec pour objectif de devenir développeur et entrepreneur technologique.",
-        en: "Start of university studies in software engineering, aiming to become a developer and technology entrepreneur."
+        fr: "Début de la formation universitaire en génie logiciel.",
+        en: "Start of university studies in software engineering."
       }
     }
   ],
 
-  /* ---------- VENTURES ---------- */
   ventures: [
     {
       id: "ridix-marketplace",
@@ -184,8 +151,8 @@ export const CONFIG = {
       category: "E-Commerce & Digital Innovation",
       status: "In Development",
       description: {
-        fr: "RIDIX Marketplace est un projet de plateforme e-commerce conçu pour rapprocher vendeurs, fournisseurs et acheteurs au sein d'un écosystème numérique unifié. Pensée pour répondre aux réalités du marché africain tout en intégrant des standards internationaux, la plateforme ambitionne de simplifier le commerce, faciliter l'accès aux produits et ouvrir de nouvelles opportunités commerciales. Ma vision : construire une infrastructure digitale évolutive capable de connecter les marchés locaux au monde.",
-        en: "RIDIX Marketplace is an e-commerce platform designed to bring sellers, suppliers, and buyers together within a unified digital ecosystem. Built around the realities of African markets while embracing international standards, the platform aims to simplify commerce, improve product accessibility, and unlock new business opportunities. My vision: to build scalable digital infrastructure connecting local markets to the world."
+        fr: "RIDIX Marketplace est un projet de plateforme e-commerce conçu pour rapprocher vendeurs, fournisseurs et acheteurs au sein d'un écosystème numérique unifié. Ma vision : construire une infrastructure digitale évolutive capable de connecter les marchés locaux au monde.",
+        en: "RIDIX Marketplace is an e-commerce platform designed to bring sellers, suppliers, and buyers together within a unified digital ecosystem. My vision: to build scalable digital infrastructure connecting local markets to the world."
       },
       vision: {
         fr: "Connecter les marchés. Simplifier le commerce. Ouvrir des opportunités.",
@@ -198,8 +165,8 @@ export const CONFIG = {
       category: "Artisanal Perfumery & Business Technology",
       status: "In Development",
       description: {
-        fr: "RIDIX Élixir est une marque de parfumerie artisanale qui associe créativité, identité de marque et savoir-faire dans l'univers du parfum. Au-delà de la création de fragrances, je développe une approche entrepreneuriale structurée, soutenue par des outils numériques destinés à organiser la production, gérer les stocks, suivre les ventes et accompagner le développement commercial. Ma vision : faire évoluer une activité artisanale vers une entreprise moderne, organisée et capable de grandir durablement.",
-        en: "RIDIX Élixir is an artisanal perfumery brand combining creativity, brand identity, and craftsmanship in the fragrance industry. Beyond creating fragrances, I am building a structured entrepreneurial approach supported by digital tools designed to organize production, manage inventory, track sales, and support business development. My vision: to transform an artisanal activity into a modern, well-organized business built for sustainable growth."
+        fr: "RIDIX Élixir est une marque de parfumerie artisanale soutenue par des outils numériques destinés à organiser la production, gérer les stocks et accompagner le développement. Ma vision : faire évoluer une activité artisanale vers une entreprise moderne et durable.",
+        en: "RIDIX Élixir is an artisanal perfumery brand supported by digital tools designed to organize production, manage inventory, and support business development. My vision: to transform an artisanal activity into a modern, sustainable business."
       },
       vision: {
         fr: "L'art du parfum. La précision du numérique. L'ambition d'entreprendre.",
@@ -208,8 +175,5 @@ export const CONFIG = {
     }
   ],
 
-  /* ---------- INSIGHTS ---------- */
-  insights: [
-    // { id, date, title: { fr, en }, excerpt: { fr, en }, url }
-  ]
+  insights: []
 };

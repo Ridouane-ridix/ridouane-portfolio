@@ -656,17 +656,13 @@
 }
 
 /* ---------- ANIMATION PRE-STATE ---------- */
+/* On ne cache que les reveals, pas le portrait ni le hero */
 [data-anim-reveal] {
     opacity: 0;
     transform: translateY(24px);
 }
 
-[data-anim-portrait] {
-    opacity: 0;
-}
-
-html.no-js [data-anim-reveal],
-html.no-js [data-anim-portrait] {
+html.no-js [data-anim-reveal] {
     opacity: 1;
     transform: none;
 }
