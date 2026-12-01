@@ -38,7 +38,7 @@ export const CONFIG = {
   },
   /* ---------- SEO ---------- */
   seo: {
-    siteUrl: "https://[DOMAINE].com",
+    siteUrl: "https://ridouane-portfolio.vercel.app",
     defaultTitle: {
       fr: "RIDOUANE — Software Engineering · Technology · Entrepreneurship",
       en: "RIDOUANE — Software Engineering · Technology · Entrepreneurship"
