@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080A09" />
+
+  <title>404 — Page introuvable | RIDOUANE</title>
+  <meta name="description" content="Cette page n'existe pas. Retournez à l'accueil du portfolio de Ridouane." />
+  <meta name="robots" content="noindex" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/design-system.css" />
+  <link rel="stylesheet" href="/css/main.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+</head>
+<body>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <main class="error-page">
+    <div class="error-page__inner">
+      <span class="error-page__code">404</span>
+      <h1 class="error-page__title" data-i18n="error.title">Page introuvable.</h1>
+      <p class="error-page__text" data-i18n="error.text">
+        La page que vous cherchez n'existe pas ou a été déplacée.
+      </p>
+      <a href="/" class="btn btn--primary btn--lg" data-i18n="error.back">Retour à l'accueil</a>
+    </div>
+  </main>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

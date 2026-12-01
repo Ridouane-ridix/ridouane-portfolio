@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080A09" />
+
+    <title>RIDOUANE — Software Engineering · Technology · Entrepreneurship</title>
+    <meta name="description"
+        content="Portfolio personnel de RIDOUANE, étudiant en génie logiciel, développeur et entrepreneur technologique." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="RIDOUANE — Technology. Vision. Execution." />
+    <meta property="og:description"
+        content="Portfolio personnel de RIDOUANE, étudiant en génie logiciel, développeur et entrepreneur technologique." />
+    <meta property="og:image" content="/assets/images/og-image.jpg" />
+    <meta property="og:url" content="https://[DOMAINE].com" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="/css/design-system.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+</head>
+
+<body>
+
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <div class="cursor" aria-hidden="true">
+        <div class="cursor__dot"></div>
+        <div class="cursor__ring"></div>
+    </div>
+
+    <header class="site-header" data-header>
+        <div class="container site-header__inner">
+            <a href="/" class="logo" aria-label="RIDOUANE — Accueil">RIDOUANE</a>
+
+            <nav class="nav" aria-label="Navigation principale">
+                <ul class="nav__list">
+                    <li><a href="/" class="nav__link is-active" data-i18n="nav.home">Accueil</a></li>
+                    <li><a href="/about.html" class="nav__link" data-i18n="nav.about">À propos</a></li>
+                    <li><a href="/expertise.html" class="nav__link" data-i18n="nav.expertise">Expertise</a></li>
+                    <li><a href="/projects.html" class="nav__link" data-i18n="nav.projects">Projets</a></li>
+                    <li><a href="/journey.html" class="nav__link" data-i18n="nav.journey">Parcours</a></li>
+                    <li><a href="/ventures.html" class="nav__link" data-i18n="nav.ventures">Ventures</a></li>
+                    <li><a href="/contact.html" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <button class="lang-switch" data-lang-switch aria-label="Changer de langue">
+                    <span data-lang-current>FR</span> / <span class="muted">EN</span>
+                </button>
+
+                <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+        <nav aria-label="Navigation mobile">
+            <ul class="mobile-menu__list">
+                <li><a href="/" class="mobile-menu__link" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="/about.html" class="mobile-menu__link" data-i18n="nav.about">À propos</a></li>
+                <li><a href="/expertise.html" class="mobile-menu__link" data-i18n="nav.expertise">Expertise</a></li>
+                <li><a href="/projects.html" class="mobile-menu__link" data-i18n="nav.projects">Projets</a></li>
+                <li><a href="/journey.html" class="mobile-menu__link" data-i18n="nav.journey">Parcours</a></li>
+                <li><a href="/ventures.html" class="mobile-menu__link" data-i18n="nav.ventures">Ventures</a></li>
+                <li><a href="/insights.html" class="mobile-menu__link" data-i18n="nav.insights">Insights</a></li>
+                <li><a href="/contact.html" class="mobile-menu__link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="container hero__inner">
+
+                <div class="hero__meta">
+                    <span class="eyebrow" data-i18n="hero.eyebrow">PROFIL TECHNOLOGIQUE INDÉPENDANT</span>
+                    <span class="availability-badge" data-availability>
+                        <span class="availability-badge__dot"></span>
+                        <span data-availability-text>Ouvert aux opportunités</span>
+                    </span>
+                </div>
+
+                <h1 class="hero__title" data-anim-hero-title>
+                    <span class="hero__line" data-i18n="hero.title1">CONSTRUIRE</span>
+                    <span class="hero__line" data-i18n="hero.title2">DES IDÉES EN</span>
+                    <span class="hero__line"><span class="editorial accent"
+                            data-i18n="hero.title3">réalité</span>.</span>
+                </h1>
+
+                <div class="hero__bottom">
+                    <p class="hero__subtitle" data-i18n="hero.subtitle">
+                        Je suis Ridouane, passionné de technologie, étudiant en génie logiciel et entrepreneur.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="/projects.html" class="btn btn--primary" data-i18n="hero.ctaPrimary">
+                            Explorer mes projets
+                        </a>
+                        <a href="/assets/cv/RIDOUANE-CV.pdf" class="btn btn--ghost" download
+                            data-i18n="hero.ctaSecondary">
+                            Télécharger mon CV
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__portrait" data-anim-portrait>
+                    <img src="/assets/images/portrait.jpg" alt="Portrait de Ridouane" width="600" height="800"
+                        loading="eager" />
+                    <span class="hero__portrait-caption">RIDOUANE · Niamey</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== INTRO / EDITORIAL STRIP ===== -->
+        <section class="strip" data-anim-reveal>
+            <div class="container">
+                <p class="strip__text">
+                    <span class="editorial">"</span>
+                    <span data-i18n="home.strip">Je ne me contente pas d'imaginer le futur. Je construis les solutions
+                        qui le rendent possible.</span>
+                    <span class="editorial">"</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== QUICK PREVIEW — EXPERTISE ===== -->
+        <section class="section preview" id="preview-expertise" data-anim-reveal>
+            <div class="container">
+                <header class="section__head">
+                    <span class="eyebrow" data-i18n="home.expertiseEyebrow">01 — Expertise</span>
+                    <h2 class="section__title" data-i18n="home.expertiseTitle">Mon univers technique.</h2>
+                </header>
+                <div class="preview__grid" data-skills-preview></div>
+            </div>
+        </section>
+
+        <!-- ===== QUICK PREVIEW — PROJECTS ===== -->
+        <section class="section preview" id="preview-projects" data-anim-reveal>
+            <div class="container">
+                <header class="section__head">
+                    <span class="eyebrow" data-i18n="home.projectsEyebrow">02 — Projets sélectionnés</span>
+                    <h2 class="section__title" data-i18n="home.projectsTitle">Des idées en mouvement.</h2>
+                </header>
+                <div class="preview__projects" data-projects-preview></div>
+                <div class="section__cta">
+                    <a href="/projects.html" class="btn btn--primary" data-i18n="hero.ctaPrimary">Explorer mes
+                        projets</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA CONTACT ===== -->
+        <section class="section cta-final" data-anim-reveal>
+            <div class="container cta-final__inner">
+                <h2 class="cta-final__title" data-i18n="home.ctaTitle">
+                    Construisons quelque chose de significatif.
+                </h2>
+                <a href="/contact.html" class="btn btn--primary btn--lg" data-i18n="home.ctaButton">Me contacter</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__brand">
+                <span class="logo">RIDOUANE</span>
+                <p class="muted">Technology. Vision. Execution.</p>
+            </div>
+            <div class="site-footer__links">
+                <a href="https://github.com/ridouane-ridix" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/ridouane-salifou/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:ridouanesalifou106@gmail.com">Email</a>
+            </div>
+            <p class="site-footer__rights muted">
+                © <span data-year></span> RIDOUANE — <span data-i18n="footer.rights">Tous droits réservés.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/animations.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080A09" />
+
+    <title>About — RIDOUANE</title>
+    <meta name="description" content="Beyond the code. Le parcours, la vision et l'approche de Ridouane." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="/css/design-system.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+</head>
+
+<body>
+
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <div class="cursor" aria-hidden="true">
+        <div class="cursor__dot"></div>
+        <div class="cursor__ring"></div>
+    </div>
+
+    <header class="site-header" data-header>
+        <div class="container site-header__inner">
+            <a href="/" class="logo" aria-label="RIDOUANE — Accueil">RIDOUANE</a>
+
+            <nav class="nav" aria-label="Navigation principale">
+                <ul class="nav__list">
+                    <li><a href="/" class="nav__link" data-i18n="nav.home">Accueil</a></li>
+                    <li><a href="/about.html" class="nav__link is-active" data-i18n="nav.about">À propos</a></li>
+                    <li><a href="/expertise.html" class="nav__link" data-i18n="nav.expertise">Expertise</a></li>
+                    <li><a href="/projects.html" class="nav__link" data-i18n="nav.projects">Projets</a></li>
+                    <li><a href="/journey.html" class="nav__link" data-i18n="nav.journey">Parcours</a></li>
+                    <li><a href="/ventures.html" class="nav__link" data-i18n="nav.ventures">Ventures</a></li>
+                    <li><a href="/contact.html" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <button class="lang-switch" data-lang-switch aria-label="Changer de langue">
+                    <span data-lang-current>FR</span> / <span class="muted">EN</span>
+                </button>
+                <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+        <nav aria-label="Navigation mobile">
+            <ul class="mobile-menu__list">
+                <li><a href="/" class="mobile-menu__link" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="/about.html" class="mobile-menu__link" data-i18n="nav.about">À propos</a></li>
+                <li><a href="/expertise.html" class="mobile-menu__link" data-i18n="nav.expertise">Expertise</a></li>
+                <li><a href="/projects.html" class="mobile-menu__link" data-i18n="nav.projects">Projets</a></li>
+                <li><a href="/journey.html" class="mobile-menu__link" data-i18n="nav.journey">Parcours</a></li>
+                <li><a href="/ventures.html" class="mobile-menu__link" data-i18n="nav.ventures">Ventures</a></li>
+                <li><a href="/insights.html" class="mobile-menu__link" data-i18n="nav.insights">Insights</a></li>
+                <li><a href="/contact.html" class="mobile-menu__link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow page-hero__eyebrow" data-i18n="about.eyebrow">01 — About</span>
+                <h1 class="page-hero__title" data-i18n="about.title">Au-delà du code.</h1>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container about-grid">
+                <div class="about-portrait" data-anim-portrait>
+                    <img src="/assets/images/portrait.jpg" alt="Portrait de Ridouane" width="600" height="800"
+                        loading="lazy" />
+                </div>
+                <div class="about-content" data-anim-reveal>
+                    <div class="about-content" data-anim-reveal>
+                        <p data-i18n="about.p1">
+                            Je suis Ridouane, étudiant en génie logiciel et passionné par les technologies numériques.
+                            Mon parcours est né d'une curiosité profonde pour l'informatique et d'une envie constante de
+                            comprendre comment les outils numériques fonctionnent. Au fil de mon apprentissage, cette
+                            curiosité s'est transformée en véritable passion pour la programmation, la conception de
+                            logiciels et la création de solutions technologiques. Aujourd'hui, je construis
+                            progressivement mes compétences avec une ambition claire : devenir un acteur capable de
+                            transformer des idées en produits concrets.
+                        </p>
+                        <p data-i18n="about.p2">
+                            Pour moi, la technologie ne se limite pas au code : elle représente un moyen de résoudre des
+                            problèmes, de simplifier le quotidien et de créer de nouvelles possibilités. J'aime analyser
+                            les défis, comprendre les besoins et imaginer des solutions utiles, accessibles et
+                            évolutives. Chaque ligne de code est une occasion d'apprendre, d'expérimenter et de
+                            progresser. Je crois particulièrement en une technologie pensée pour les personnes,
+                            construite avec rigueur et guidée par une vision claire.
+                        </p>
+                        <h3 data-i18n="about.philosophy">Ma philosophie</h3>
+                        <p data-i18n="about.p3">
+                            Au-delà du développement logiciel, je m'intéresse profondément à l'entrepreneuriat et à la
+                            création de projets innovants. À travers des initiatives comme RIDIX Marketplace, RIDIX
+                            Élixir et ROUBINA AI, je cherche à explorer différentes façons de transformer des idées en
+                            réalisations concrètes. Mon ambition est de développer une expertise solide, de collaborer
+                            avec des talents du monde entier et de participer à des projets technologiques ayant un
+                            impact réel, depuis le Niger jusqu'à l'international.
+                        </p>
+                        <h3 data-i18n="about.motivation">Ce qui me motive</h3>
+                        <p data-i18n="about.p4">
+                            Je suis animé par la curiosité, l'envie d'apprendre et la volonté de repousser constamment
+                            mes limites. J'aime découvrir de nouvelles technologies, expérimenter, relever des défis et
+                            comprendre ce qui se cache derrière les innovations. Je considère chaque difficulté comme
+                            une occasion de devenir meilleur et chaque projet comme une nouvelle expérience. Je ne
+                            prétends pas tout savoir : je suis en construction, mais je sais où je veux aller. Mon
+                            objectif est simple : apprendre sans cesse, créer avec intention et laisser une empreinte
+                            positive à travers ce que je construis.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__brand">
+                <span class="logo">RIDOUANE</span>
+                <p class="muted">Technology. Vision. Execution.</p>
+            </div>
+            <div class="site-footer__links">
+                <a href="https://github.com/ridouane-ridix" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/ridouane-salifou/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:ridouanesalifou106@gmail.com">Email</a>
+            </div>
+            <p class="site-footer__rights muted">
+                © <span data-year></span> RIDOUANE — <span data-i18n="footer.rights">Tous droits réservés.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/animations.js"></script>
+</body>
+
+</html>
